@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #ea0d44;
+  --color-brand-hover: #d10a3b;
+  --color-secondary: #ffb500;
+  --color-secondary-hover: #e09f00;
+  --color-secondary-light: #ffcd54;
+}
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #171717;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: inherit;
+}
